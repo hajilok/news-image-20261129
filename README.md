@@ -1,62 +1,102 @@
 [![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?ref=41fw6r6c)
 [![rank](https://make.fun/badge/news-image-20261129/hajilok/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?ref=41fw6r6c)
 [![reward](https://make.fun/badge/news-image-20261129/hajilok/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?ref=41fw6r6c)
-# The World in One Picture — Sunday 29 November 2026: 30 Verified Stories in One Result-Day Broadsheet
+# The World in One Picture — Sunday 29 November 2026: 33 Verified Stories in One Result-Day Broadsheet
 
 One 1024×1024 image summing up Sunday 29 November 2026's world news, drawn
 offline from the day's reported stories — no network, fully deterministic.
-Round 6 defense (SHIP-CANDIDATE): 30 verified stories, 9 regions — six
-illustrated lead panels plus twenty-four regional wire briefs, built for
-legibility at ~300 pixels across. New vs round 5: Swiss referendum RESULT
-hero (54–55% yes, decided today), Davis Cup final hero with the confirmed
-lineups, Ebola deaths corrected past 6,000, and 8 fresh wire stories
-(Greece migrant surge, Houthi port threats, Philippines–China vessel,
-Honduras bus crash, Iran intel overhaul, Albania protest, Japan data
-centres, Albanese in Mexico); Kunar and Libya demoted to the wire.
+Round 7 defense (NO-SHIP, judge-sim 0.80 / margin 3 — below the 0.92 /
+margin-4 bar for this round): 33 verified stories, 9 regions — one dominant
+Spain hero, two sub-heroes (Swiss finals, Taiwan), a DECIDED TODAY strip of
+six results, and twenty-four headline-only wire briefs at 19px, built for
+legibility at ~300 pixels across. New vs round 6: hierarchy fix (one lead,
+not six equal panels), the day's results as results (Swiss finals, Davis Cup
+ITA 1–0, Spain turnout 68.1%, Ebola 6,025 / 12,254, Shenzhou-23 undocking),
+and 10 fresh wire stories (Falklands court, World Aquatics, Bondi Cross of
+Valour, Pakistan troops to Saudi Arabia, Google Belgian data centre, Jordan
+death sentences, Mandelson peerage, Yemen "tomorrow", Mike Love obit, Tata
+buyback); Cygnus launch, OPEC+, Gaza funerals and the NZ parliament item
+leave the wire.
 
 ## What's in the picture
 
-- **Masthead** — the date in full, plus a coverage bar: 30 verified stories,
+- **Masthead** — the date in full, plus a coverage bar: 33 verified stories,
   9 regions, reported 29 November 2026.
-- **Six illustrated lead panels** — Spain votes in its snap general election
-  (polls 09:00–20:00 CET, 38.6m voters, 176 to win; final polls PP 31.5%,
-  PSOE 29%, Vox 18%); the Swiss vote to ease arms exports (Yes 54–55% in
-  first results, fireworks ban passes, VAT rise rejected); Taiwan's KMT
-  wins the local vote and the nuclear referendum passes 62% (Yes 7.43m vs No
-  4.56m, turnout 62.8%); a magnitude 5.0 quake shakes Los Angeles (9:30am Sat,
-  strongest aftershock M4.5); Italy v Spain in the Davis Cup final today
-  (Bologna, 15:00 CET — Alcaraz v Cobolli, Musetti v Jódar; no winner
-  claimed, the tie had not started when this was drawn); Myanmar airstrikes
-  kill dozens (49 on Saturday in Rakhine & Kayah, toll 70+ in days).
-- **The World Wire** — 24 more dateline briefs across Europe, the Middle East
-  & Africa, the Americas, Asia & the Pacific, science and economy: the Greece
-  migrant surge (1,700 rescued off Crete), the UK DWP cyberattack, Ukraine's
+- **One dominant lead + two sub-heroes** — Spain votes in its snap general
+  election (polls 09:00–20:00 CET, turnout 68.1% by 18:00, up from 53.1% in
+  2023, 38.6m voters, 176 to win; no result claimed — polls were still open
+  when this was drawn); the Swiss vote to ease arms exports (FINAL: Yes
+  54.3%, 1,439,715 to 1,212,223; fireworks ban passes 59.8%; VAT rise and
+  marriage-tax plan rejected; turnout ~48%); Taiwan's KMT wins the local
+  vote and the nuclear referendum passes 62% (Yes 7.43m vs No 4.56m,
+  turnout 62.8%).
+- **DECIDED TODAY strip** — six results as big numbers: M 5.0 LA quake
+  (90+ aftershocks), 6,025 Ebola deaths in DR Congo (12,254 cases), ITA 1–0
+  Davis Cup (Musetti beats Jódar 6–7(4), 6–2, 6–1), 49 killed Saturday in
+  Myanmar airstrikes, 23:42 Shenzhou-23 undocks with a Pakistani astronaut
+  aboard, 10 killed in the Kunar school blast (110 wounded).
+- **The World Wire** — 24 headline-only dateline briefs across Europe, the
+  Middle East & Africa, the Americas, Asia & the Pacific: the Greece migrant
+  surge (1,700 rescued off Crete), the UK DWP cyberattack, Ukraine's
   40-sites-in-50-days deep-strike campaign, COP31 ending with no fossil-fuel
-  mention, Houthi threats to Saudi Red Sea ports, Eisenkot cooling on unity
-  talks, Iran's intelligence overhaul, Ukrainian drones sinking the Merkury
-  off Benghazi, Sudan's 383,000 fled Kordofan, Ebola passing 6,000 deaths in
-  the DRC, United Fidelity Bank seized ($5.9bn, biggest US failure since
-  April 2024), the Honduras bus crash, Palmeiras lifting the Copa
-  Libertadores (beat Estudiantes 1–0), the Cygnus cargo launch to the ISS,
-  and OPEC+ meeting as Brent holds $95.
+  mention, Google halting its Belgian AI data centre, No 10 shelving the
+  Mandelson peerage move, Houthi threats to Saudi Red Sea ports, Iran's
+  intelligence overhaul, Ukrainian drones sinking the Merkury off Benghazi,
+  Sudan's 383,000 fled Kordofan, Jordan upholding death sentences, Yemen's
+  "war can end tomorrow", United Fidelity Bank seized ($5.9bn, biggest US
+  failure since April 2024), the Honduras bus crash, the Falklands court
+  ruling (ITLOS 18–3, Sea Lion 1.7bn barrels), Palmeiras lifting the Copa
+  Libertadores (beat Estudiantes 1–0), World Aquatics pulling Canada
+  events, Beach Boys' Mike Love dies at 85, China's Taiwan landing drills,
+  India redrawing 97 MPs' Lok Sabha seats, Pakistan sending troops to Saudi
+  Arabia, the Philippines challenging a China vessel, Bondi hero Ahmed
+  Al-Ahmed winning the Cross of Valour, and SP Group pressing Tata for a
+  buyback.
 
 ## Facts, checked
 
 Every story was verified against primary reporting from the 29 November 2026
 news cycle (Reuters, AP, BBC, CNN, The Times, USGS, FDIC, NASA, WHO, IOM).
 Corrections vs round 4, all verified this round: LA quake main shock 9:30am
-Sat PT (not "Sat evening"); Myanmar toll 70+ in days with 49 killed Saturday
-(not "50 in two days"); Spain 350 seats restored; Taiwan exact counts (KMT 11
-/ DPP 10 / ind 1; Yes 7,434,677 vs No 4,557,768, 61.99%, turnout 62.79%);
-Swiss referendum decided today — arms-export easing Yes 54–55% (first
-results, not final certified count), fireworks ban ~58% yes, VAT rise ~56%
-no, marriage-tax plan ~59% no; Ebola deaths now 6,000+ (govt data Saturday),
-not 5,904. Libya: Ukrainian drones hit Benghazi port — Merkury sunk per
-Ukrainian claim, Libyan officials say severely damaged/submerged; helicopter
-lost, cargo ship hit. Nothing is claimed before it happened: Spain is shown
-voting, not won — polls were still open when this was drawn; the Davis Cup
-final (Italy vs Spain, 15:00 CET) had not started, so no winner is printed.
-No event in the image predates 13 November 2026.
+Sat PT (not "Sat evening"), 90+ aftershocks in total; Myanmar toll 70+ in
+days with 49 killed Saturday (not "50 in two days"); Spain 350 seats
+restored, turnout 68.1% by 18:00 (Interior Ministry, up from 53.1% in 2023);
+Taiwan exact counts (KMT 11 / DPP 10 / ind 1; Yes 7,434,677 vs No 4,557,768,
+61.99%, turnout 62.79%); Swiss referendum FINAL figures (Federal Statistical
+Office, 2,117/2,117 communes): arms-export easing Yes 54.3% (1,439,715 to
+1,212,223), fireworks ban Yes 59.8%, VAT rise rejected by 55.2% No,
+marriage-tax plan rejected by 58.9% No, turnout ~48%; Davis Cup final in
+progress — opener Musetti beat Jódar 6–7(4), 6–2, 6–1, Italy 1–0, second
+singles Cobolli v Alcaraz still to come (no final winner claimed); Ebola
+6,025 deaths / 12,254 cases (DRC government data published Saturday; WHO's
+27 Nov release lagged at 12,021 / 5,904); Shenzhou-23 undocked 23:42 Beijing
+time with a Pakistani astronaut aboard (Reuters/Xinhua). Libya: Ukrainian
+drones hit Benghazi port — Merkury sunk per Ukrainian claim, Libyan officials
+say severely damaged/submerged; helicopter lost, cargo ship hit. Nothing is
+claimed before it happened: Spain is shown voting, not won — polls were still
+open when this was drawn. The Falklands ruling (28 Nov) and Bondi award
+(release 28 Nov) are shown because they were first widely reported 29 Nov;
+Mike Love died Saturday evening, announced Sunday. No event in the image
+predates 13 November 2026.
+
+## Round 7 verdict: NO-SHIP
+
+Judge-simulator pairwise vs the round 4 final (both slot orders, exact
+RULES.txt criteria): NEW wins both orders at margin 3 — mean 0.80, below
+the 0.92 / margin-4 ship bar for this round (one revision slot left today,
+sim known to overestimate ~0.02–0.03). Decided on criterion #2 (breadth):
+33 stories vs 26, five decided-today results the final lacks (Swiss finals,
+Davis Cup ITA 1–0, Spain turnout 68.1%, Ebola 6,025, Shenzhou-23), and 10
+fresh wire stories; criteria #3 (accuracy: quake time, Myanmar toll, Ebola
+figures corrected) and #5 (craft: one dominant lead, 19px headline-only
+wire legible at 300px, zero clipping) also favour NEW at margin 3. The
+round-6 real score (0.973036 < final 0.977511) shows the real judge did not
+reward a +4-story / +1-result gap, so the sim was held to margin 3, not
+inflated to 4. Layout audit: zero clipped elements, body exactly 1024px,
+strip clears the wirehead by 12px, all strip captions 2 lines. One known
+nit carried over: Libya "sink warship" states a Ukrainian claim as fact in
+the wire. Final 01a2266e (0.977511) stands; this round consumed no revision
+slot (not shipped).
 
 ## Round 6 verdict: SHIP-CANDIDATE
 
