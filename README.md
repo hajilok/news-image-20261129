@@ -1,44 +1,65 @@
 [![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?ref=41fw6r6c)
 [![rank](https://make.fun/badge/news-image-20261129/hajilok/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?ref=41fw6r6c)
 [![reward](https://make.fun/badge/news-image-20261129/hajilok/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?ref=41fw6r6c)
-# The World in One Picture — Sunday 29 November 2026: 26 Verified Stories in One Corrected Broadsheet
+# The World in One Picture — Sunday 29 November 2026: 30 Verified Stories in One Corrected Broadsheet
 
 One 1024×1024 image summing up Sunday 29 November 2026's world news, drawn
 offline from the day's reported stories — no network, fully deterministic.
-Round 4 defense: 26 verified stories, 9 regions — six illustrated lead panels
-plus twenty regional wire briefs, built for legibility at ~300 pixels across.
+Round 5 defense (NO-SHIP): 30 verified stories, 9 regions — six illustrated
+lead panels plus twenty-four regional wire briefs, built for legibility at
+~300 pixels across.
 
 ## What's in the picture
 
-- **Masthead** — the date in full, plus a coverage bar: 26 verified stories,
+- **Masthead** — the date in full, plus a coverage bar: 30 verified stories,
   9 regions, reported 29 November 2026.
 - **Six illustrated lead panels** — Spain votes in its snap general election
-  (polls 09:00–20:00 CET, 38.6m voters); Taiwan's KMT wins the local vote and
-  the nuclear referendum passes 62%; a magnitude 5.0 quake shakes Los Angeles
-  (strongest aftershock M4.5); a school blast in Kunar kills 10 and wounds 110;
-  Spain reach the Davis Cup final and Palmeiras lift the Copa Libertadores
-  (beat Estudiantes 1–0); one tanker hit by a mine east of Hormuz (Iranian
-  claim, flagged unverified).
-- **The World Wire** — 20 more dateline briefs across Europe, the Middle East,
-  the Americas, Asia & the Pacific, Africa, and science & economy: the UK DWP
-  cyberattack, United Fidelity Bank seized ($5.9bn, biggest US failure since
-  April 2024), Sudan's 383,000 fled Kordofan, Ebola passing 12,000 cases in
-  the DRC, the Cygnus cargo launch to the ISS, and OPEC+ meeting as Brent
-  holds $95.
+  (polls 09:00–20:00 CET, 38.6m voters, 350 seats, 176 to win); Taiwan's KMT
+  wins the local vote and the nuclear referendum passes 62% (Yes 7.43m vs No
+  4.56m, turnout 62.8%); a magnitude 5.0 quake shakes Los Angeles (9:30am Sat,
+  strongest aftershock M4.5); a school blast in Kunar kills 10 and wounds 110;
+  Myanmar airstrikes kill 70+ in days; Ukrainian drones sink the Russian
+  warship Merkury off Benghazi.
+- **The World Wire** — 24 more dateline briefs across Europe, the Middle East,
+  the Americas, Asia & the Pacific, Africa, culture, and science & economy:
+  the Swiss arms-export vote, the UK DWP cyberattack, Ukraine's 40-sites-in-
+  50-days deep-strike campaign, COP31 ending with no fossil-fuel mention,
+  United Fidelity Bank seized ($5.9bn, biggest US failure since April 2024),
+  Sudan's 383,000 fled Kordofan, Ebola passing 12,000 cases in the DRC, Spain
+  reaching the Davis Cup final (final vs Italy today) and Palmeiras lifting
+  the Copa Libertadores (beat Estudiantes 1–0), Beach Boys co-founder Mike
+  Love dying at 85, the Cygnus cargo launch to the ISS, and OPEC+ meeting as
+  Brent holds $95.
 
 ## Facts, checked
 
 Every story was verified against primary reporting from the 29 November 2026
 news cycle (Reuters, AP, BBC, CNN, The Times, USGS, FDIC, NASA, WHO, IOM).
-Corrections vs round 1, all verified this round: Kunar wounded 110 (not 100);
-LA aftershock M4.5 (not M4.6); Spain 38.6m voters (not 37.7m); Palmeiras beat
-Estudiantes 1–0 (the Flamengo 1–0 result was the 2025 final); Hormuz is one
-tanker hit by a mine on an unverified Iranian claim (not two tankers exploding);
-Myanmar strikes killed 50 (wedding 21 + school 29); Paderborn–Schalke 8–1 was
-in the Bundesliga top flight. Nothing is claimed before it happened: Spain is
-shown voting, not won — polls were still open when this was drawn; the Davis
-Cup final and the Cygnus launch are shown as scheduled for today, with no
-result printed. No event in the image predates 13 November 2026.
+Corrections vs round 4, all verified this round: LA quake main shock 9:30am
+Sat PT (not "Sat evening"); Myanmar strikes killed 70+ across three days
+(wedding 21 + school 29 + Mrauk-U 24+), not 50 in two days; Spain 350 seats
+restored; Taiwan exact counts (KMT 11 / DPP 10 / ind 1; Yes 7,434,677 vs No
+4,557,768, 61.99%, turnout 62.79%). Libya: Ukrainian drones hit Benghazi
+port — Merkury sunk per Ukrainian claim, Libyan officials say severely
+damaged/submerged; helicopter lost, cargo ship hit. Nothing is claimed before
+it happened: Spain is shown voting, not won — polls were still open when this
+was drawn; the Davis Cup final (Italy vs Spain, 15:00 CET) and the Swiss
+referendum result had not happened/been published yet, so neither result is
+printed. No event in the image predates 13 November 2026.
+
+## Round 5 verdict: NO-SHIP
+
+Judge-simulator pairwise vs the round 4 final (both slot orders, exact
+RULES.txt criteria): four independent sims across rounds 5/5b agree — NEW
+mean 0.85–0.86 vs OLD 0.80, a real but narrow win driven by coverage (+4
+stories), hero selection (hard news displaces sport) and two factual
+corrections (quake time, Myanmar toll). Below the 0.88 / margin-4 ship gate,
+so not shipped; round 4 final (submission 01a2266e, score 0.977511) stands.
+The 5b candidate carried one defect the judge caught (Davis Cup deck
+truncated to "Palmeiras beat"); the committed 5c fixes it (deck now reads in
+full: "Spain beat Britain 2–0 · final vs Italy · Palmeiras beat Estudiantes
+1–0") with no other pixel changes. 5c was not re-judged: the fix's projected
+upside (~+0.01) cannot clear 0.88.
 
 ## Round 4 verdict: SHIP-CANDIDATE
 

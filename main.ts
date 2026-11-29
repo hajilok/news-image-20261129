@@ -3,8 +3,9 @@
 // news (26 stories, 9 regions, 1024x1024). This program's only job is to place
 // those exact bytes at /output/entry.png, after checking the picture against the
 // gate's limits itself so a bad file fails loudly here instead of at grading.
-// Verified 29 Nov 2026: two clean runs write byte-identical output
-// (SHA-256 2d7629ed…e6e2d0, 1024x1024 PNG, 187762 bytes, exit 0, no stderr).
+// Round 5 NO-SHIP candidate, verified 29 Nov 2026: two clean runs write
+// byte-identical output (SHA-256 f2d0783c…0786ae, 1024x1024 PNG, 208706 bytes,
+// exit 0, no stderr). Not shipped: judge-sim 0.86 vs round 4, below 0.88 gate.
 
 import { closeSync, copyFileSync, fstatSync, openSync, readSync } from 'node:fs';
 import { join } from 'node:path';
