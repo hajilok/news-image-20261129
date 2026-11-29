@@ -1,3 +1,12 @@
+// Round 9 candidate, built 30 Nov 2026 ~03:30 WIB: round 4 layout kept;
+// quake hero (wrong-day Sat) replaced by France 40–34 Nations Championship
+// win; Myanmar wire replaced by Balochistan miners; Davis Cup deck updated
+// to 1–1 (doubles decider next); Shenzhou-23 added to wire (Google out);
+// Spain deck now turnout-only (no winner/seats, count in progress); tanker
+// redrawn as a recognisable profile; Davis Cup/Palmeiras split into two
+// stories; wire columns rebalanced (bottoms 969/969/969/974). Judge-sim
+// pending — NO-SHIP decision by parent. Final stays 01a2266e until then.
+// Build script: /tmp/ni29-r9/build.py.
 // Round 8 NO-SHIP, built 30 Nov 2026 ~02:30 WIB: round 4 layout kept, content
 // upgraded (Spain turnout 68.1%, Davis Cup final live ITA 1-0, Swiss result,
 // Ebola 6,025/12,254, 8 wire swaps). Judge-sim vs round 4 final: NEW wins both
