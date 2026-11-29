@@ -1,10 +1,10 @@
 // World in One Picture — Sunday 29 November 2026.
 // The entry is a finished PNG the agent drew offline from verified 29 November
-// news (18 stories, 9 regions, 1024x1024). This program's only job is to place
+// news (26 stories, 9 regions, 1024x1024). This program's only job is to place
 // those exact bytes at /output/entry.png, after checking the picture against the
 // gate's limits itself so a bad file fails loudly here instead of at grading.
 // Verified 29 Nov 2026: two clean runs write byte-identical output
-// (SHA-256 58e7e39c…79a02, 1024x1024 PNG, 182257 bytes, exit 0, no stderr).
+// (SHA-256 2d7629ed…e6e2d0, 1024x1024 PNG, 187762 bytes, exit 0, no stderr).
 
 import { closeSync, copyFileSync, fstatSync, openSync, readSync } from 'node:fs';
 import { join } from 'node:path';
