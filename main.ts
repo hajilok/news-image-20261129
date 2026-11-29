@@ -1,3 +1,8 @@
+// Round 8 NO-SHIP, built 30 Nov 2026 ~02:30 WIB: round 4 layout kept, content
+// upgraded (Spain turnout 68.1%, Davis Cup final live ITA 1-0, Swiss result,
+// Ebola 6,025/12,254, 8 wire swaps). Judge-sim vs round 4 final: NEW wins both
+// orders at margin 3, mean 0.80 — below the 0.92 / margin-4 bar, so NOT shipped.
+// Final stays 01a2266e. Build script: /tmp/ni29-r8/build.py.
 // World in One Picture — Sunday 29 November 2026.
 // The entry is a finished PNG the agent drew offline from verified 29 November
 // news (33 stories, 9 regions, 1024x1024). This program's only job is to place

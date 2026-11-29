@@ -18,6 +18,26 @@ death sentences, Mandelson peerage, Yemen "tomorrow", Mike Love obit, Tata
 buyback); Cygnus launch, OPEC+, Gaza funerals and the NZ parliament item
 leave the wire.
 
+## Round 8 verdict: NO-SHIP (judge-sim 0.80 / margin 3, below 0.92 / margin-4 bar)
+
+Round 8 (30 Nov 2026 ~02:30 WIB, built by subagent, PIL): round 4's exact
+six-panel layout kept, content upgraded only — Spain turnout 68.1% by 18:00
+(verified Reuters), Davis Cup final live ITA 1–0 (Musetti beats Jodar 6-7(4),
+6-2, 6-1, Alcaraz–Cobolli next; title NOT claimed, final still in progress),
+Swiss referendum result in the wire (Yes 54.3%, 1,439,715–1,212,223; fireworks
+ban 59.8%; VAT rise rejected), Ebola corrected to 6,025 dead / 12,254 cases
+(DRC govt data 28 Nov), LA quake time corrected (9:30am Sat, 90+ aftershocks),
+Myanmar 49 killed Saturday; 8 wire swaps in (Houthis/Red Sea, Greece 1,700
+migrants, Ukraine 40 sites, COP31, Google Belgian centre, Pakistan troops,
+Bondi hero) for round 4's weakest items. 26 stories, 1024x1024, 222,137 bytes,
+zero clipping, 300px check PASS (one cosmetic nit: wire col 1 ends ~65px high).
+Judge-sim vs round 4 final: round 8 wins both orders at margin 3, mean 0.80 —
+genuine but incremental upgrade on a near-twin layout; round 6's lesson (sim
+0.90 shipped a real 0.973 < final) says 0.80 predicts at/below the final, so
+NOT shipped. Final stays 01a2266e. Last revision slot today (UTC) preserved;
+deadline 2026-12-01T00:00Z, fresh quota tomorrow. Build: /tmp/ni29-r8/build.py;
+verdict: /tmp/ni29-r8-judge-verdict.md.
+
 ## What's in the picture
 
 - **Masthead** — the date in full, plus a coverage bar: 33 verified stories,
