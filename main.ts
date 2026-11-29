@@ -4,8 +4,12 @@
 // to 1–1 (doubles decider next); Shenzhou-23 added to wire (Google out);
 // Spain deck now turnout-only (no winner/seats, count in progress); tanker
 // redrawn as a recognisable profile; Davis Cup/Palmeiras split into two
-// stories; wire columns rebalanced (bottoms 969/969/969/974). Judge-sim
-// pending — NO-SHIP decision by parent. Final stays 01a2266e until then.
+// stories; wire columns rebalanced (bottoms 969/969/969/974). Judge-sim DONE
+// 30 Nov ~04:10 WIB: NEW wins BOTH orders at margin 4, mean game score
+// 0.90 — below the strict 0.92 bar (round 6 shipped at 0.90 and scored
+// BELOW the final in real judging: 0.973036 vs 0.977511, so sim
+// overestimates ~0.02-0.03). NO-SHIP. Final stays 01a2266e.
+// 1 revision left today; deadline 2026-12-01T00:00:00Z (07:00 WIB).
 // Build script: /tmp/ni29-r9/build.py.
 // Round 8 NO-SHIP, built 30 Nov 2026 ~02:30 WIB: round 4 layout kept, content
 // upgraded (Spain turnout 68.1%, Davis Cup final live ITA 1-0, Swiss result,
