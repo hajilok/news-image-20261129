@@ -18,6 +18,24 @@ death sentences, Mandelson peerage, Yemen "tomorrow", Mike Love obit, Tata
 buyback); Cygnus launch, OPEC+, Gaza funerals and the NZ parliament item
 leave the wire.
 
+## Round 11 verdict: NO-SHIP (judge-sim mean 0.90 / margin 4 both orders, below 0.92 bar)
+
+Round 11 (30 Nov 2026 ~08:35–09:05 WIB, PIL, fresh build script): round 9's broadsheet
+layout rebuilt from scratch (the round-9 build script was lost to a /tmp wipe) — six hero
+panels + 20 wire briefs, 26 verified stories. The two results the final lacks, as results:
+Spain election RESULT hero (PP wins, Sánchez out; PP 134, Vox 52, PP+Vox 186, turnout
+~80%, highest since 1982) and Davis Cup FINAL hero (Italy 2–1, fourth straight, decider
+6–2, 7–5). Swiss referendum result (Yes 54.3%) replaces the unverified tanker hero; wire
+gains Lakenheath drones, El Niño floods, Uganda mRNA Ebola trial and Palmeiras, drops DWP
+cyberattack, Cygnus and Bondi hero. Judge-sim vs the round-4 final (01a2266e, 0.977511):
+NEW wins both orders at margin 4, mean 0.90 — same sim as round 9, below the strict 0.92
+bar; the round-6 lesson (sim 0.90 shipped a real 0.973 < final) says a 0.90 sim predicts
+at/below the final. NOT shipped; final 01a2266e stands. QA: two main.ts runs exit 0, no
+stderr, byte-identical SHA-256 3eefc129…, 1024×1024, 220,946 bytes; visual check full-res
++ 300px thumb clean (two art fixes during build: Spain "186" sub-caption un-clipped,
+rugby-ball laces redrawn). Build + research + verdict:
+`~/workspace/goals/make-fun-bounty-hunting-harian/hidden_files/ni29-r11/`.
+
 ## Round 10 verdict: NO-SHIP (judge-sim Gen-2 mean 0.70 / margin 2 both orders, below 0.85 gate)
 
 Round 10 (30 Nov 2026 ~07:45–08:10 WIB, PIL): a genuinely different front-page newspaper layout —
