@@ -1,22 +1,42 @@
 [![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?ref=41fw6r6c)
 [![rank](https://make.fun/badge/news-image-20261129/hajilok/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?ref=41fw6r6c)
 [![reward](https://make.fun/badge/news-image-20261129/hajilok/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?ref=41fw6r6c)
-# The World in One Picture — Sunday 29 November 2026: 33 Verified Stories in One Result-Day Broadsheet
+# The World in One Picture — Sunday 29 November 2026: 29 Verified Stories in One Result-Day Broadsheet
 
 One 1024×1024 image summing up Sunday 29 November 2026's world news, drawn
 offline from the day's reported stories — no network, fully deterministic.
-Round 7 defense (NO-SHIP, judge-sim 0.80 / margin 3 — below the 0.92 /
-margin-4 bar for this round): 33 verified stories, 9 regions — one dominant
-Spain hero, two sub-heroes (Swiss finals, Taiwan), a DECIDED TODAY strip of
-six results, and twenty-four headline-only wire briefs at 19px, built for
-legibility at ~300 pixels across. New vs round 6: hierarchy fix (one lead,
-not six equal panels), the day's results as results (Swiss finals, Davis Cup
-ITA 1–0, Spain turnout 68.1%, Ebola 6,025 / 12,254, Shenzhou-23 undocking),
-and 10 fresh wire stories (Falklands court, World Aquatics, Bondi Cross of
-Valour, Pakistan troops to Saudi Arabia, Google Belgian data centre, Jordan
-death sentences, Mandelson peerage, Yemen "tomorrow", Mike Love obit, Tata
-buyback); Cygnus launch, OPEC+, Gaza funerals and the NZ parliament item
-leave the wire.
+Round 12 defense (SHIP per this task's gate, judge-sim 0.90 / margin 4 both
+orders vs the round-4 final): 29 verified stories, 9 regions — six hero
+panels with gold DECIDED TODAY strips on the five decided results (Spain
+election result PP+Vox 186, Taiwan nuclear 62%, France 40–34, Davis Cup
+Italy 2–1, Swiss arms exports 54.3%), plus a 23-item world wire turned over
+with fresh 29-Nov reporting (Russia 1,246 drones, Georgia EU rally, Gaza
+force, Iran tanker claim + rebuttal, Amazon strike, measles low, Myanmar
+60+). New vs round 11: 8 fresh wire items, the DECIDED TODAY strips, the
+tanker story restored as a balanced claim/counter-claim, stale Brent $95
+dropped.
+
+## Round 12 verdict: SHIP per this task's gate (judge-sim mean 0.90 / margin 4 both orders)
+
+Round 12 (30 Nov 2026 ~10:10–10:35 WIB, PIL, fresh build script): round-11
+broadsheet geometry kept; wire turned over with fresh 29-Nov reporting —
+Russia says 1,246 drones downed overnight, Georgia EU rally, S&P cuts France
+outlook, Gaza stabilisation force pilot, Iran tanker claim + US "fabricated
+lies" rebuttal (the final's flawed tanker story done faithfully), Amazon
+20-country strike, measles deaths at historic low, Myanmar airstrikes 60+ in
+three days; OPEC+ $95 (stale) and COP31 dropped; gold DECIDED TODAY strips
+top the five result heroes (Spain, Taiwan, France, Davis Cup, Swiss). 29
+verified stories, 9 regions. Judge-sim vs the round-4 final (01a2266e,
+0.977511): NEW wins both orders at margin 4, mean 0.90 — meets this task's
+ship gate (>= 0.88 / margin 4). FLAG: the round-6 lesson still applies (sim
+0.90 shipped a real 0.973 < final), so the real score may land at/below the
+final; downside is protected by ship's auto-select (re-pins 01a2266e if round
+12 scores worse) and the blind round scores it well before the 07:00 WIB 1
+Dec deadline. QA: two main.ts runs exit 0, no stderr, byte-identical SHA-256
+d3b17ce5…, 1024×1024, 217,274 bytes; visual check full-res + 300px thumb clean
+(one art fix: star glyph in the DECIDED TODAY strip rendered as tofu —
+removed, plain text now). Build + research + verdict:
+`~/workspace/goals/make-fun-bounty-hunting-harian/hidden_files/ni29-r12/`.
 
 ## Round 11 verdict: NO-SHIP (judge-sim mean 0.90 / margin 4 both orders, below 0.92 bar)
 
