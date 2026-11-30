@@ -1,3 +1,14 @@
+// Round 10 NO-SHIP, built 30 Nov 2026 ~07:45-08:10 WIB: NEW newspaper front-page
+// layout (cream paper, serif masthead, Spain-result lead + seat bar chart, 3 heroes,
+// DECIDED TODAY strip, 21 wire briefs; 31 stories, 9 regions). Two results the final
+// lacks: Spain election RESULT (PP 134, Vox 52, PP+Vox 186, Sanchez out, turnout ~80%)
+// and Davis Cup FINAL (Italy 2-1, 4th straight). Judge-sim vs round 2 final: Gen-1
+// mean 0.75 (0.70 + 0.80), Gen-2 mean 0.70 (0.70 + 0.70, both orders margin 2) —
+// below the 0.85 task gate; sim overestimates ~0.02-0.03, so 0.70 predicts below the
+// 0.977511 final. NO-SHIP. Final stays 01a2266e. Post-verdict caption fix (not
+// re-judged): "Vox set to enter national government" (no coalition formed 29 Nov).
+// Build script + research: ~/workspace/goals/make-fun-bounty-hunting-harian/hidden_files/ni29-r10/
+// (note: /tmp was wiped by an environment reset mid-round; build moved to the goal dir).
 // Round 9 candidate, built 30 Nov 2026 ~03:30 WIB: round 4 layout kept;
 // quake hero (wrong-day Sat) replaced by France 40–34 Nations Championship
 // win; Myanmar wire replaced by Balochistan miners; Davis Cup deck updated

@@ -18,6 +18,24 @@ death sentences, Mandelson peerage, Yemen "tomorrow", Mike Love obit, Tata
 buyback); Cygnus launch, OPEC+, Gaza funerals and the NZ parliament item
 leave the wire.
 
+## Round 10 verdict: NO-SHIP (judge-sim Gen-2 mean 0.70 / margin 2 both orders, below 0.85 gate)
+
+Round 10 (30 Nov 2026 ~07:45–08:10 WIB, PIL): a genuinely different front-page newspaper layout —
+cream paper, serif masthead, full-width Spain RESULT lead with a seat bar chart (PP 134 / PSOE 116 /
+Vox 52 / Others 48, "PP + Vox = 186"), three hero cards (Davis Cup FINAL Italy 2–1, Taiwan, France
+40–34), a DECIDED TODAY strip, and 21 wire briefs — 31 verified stories, 9 regions. The two results
+the final lacks, both decided on 29 Nov: Spain's election outcome (PP wins, Sánchez out after 8 years,
+turnout ~80%, highest since 1982) and the Davis Cup final (Italy 2–1, fourth straight title). Gen-1
+judge-sim vs the round 2 final: 0.70 + 0.80 = mean 0.75; Gen-2 (seat-caption arithmetic fixed, heavy
+wire stories restored — Ukraine 40 sites, China Taiwan drills, India 97 seats, COP31, OPEC+, Gaza MSF
+funerals): 0.70 + 0.70 = mean 0.70, margin 2 in both orders. Both sims agree NEW wins on the two
+headline results but narrowly, and the round-6 lesson (sim 0.90 shipped a real 0.973 < final 0.977511)
+says a 0.70 sim predicts below the final. NOT shipped; final 01a2266e (0.977511) stands. Post-verdict
+accuracy fix, not re-judged: caption softened to "Vox set to enter national government for the first
+time" (no coalition had formed on 29 Nov). Build: `~/workspace/goals/make-fun-bounty-hunting-harian/hidden_files/ni29-r10/build.py`;
+verdicts: same dir, `research.md`. NOTE: /tmp was wiped by an environment reset mid-round; build and
+research were moved into the goal's hidden_files for persistence.
+
 ## Round 8 verdict: NO-SHIP (judge-sim 0.80 / margin 3, below 0.92 / margin-4 bar)
 
 Round 8 (30 Nov 2026 ~02:30 WIB, built by subagent, PIL): round 4's exact
